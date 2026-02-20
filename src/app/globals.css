@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+/* Couple Memo – Design tokens */
+:root {
+	--background: #ffffff;
+	--card: #f0f9ff;
+	--text-primary: #1e293b;
+	--text-muted: #64748b;
+	--border: #e0f2fe;
+	--brand: #ff5c8d;
+	--accent: #5ec8e8;
+	--explore: #38bdf8;
+	--success: #22c55e;
+	--warning: #facc15;
+	--danger: #ef4444;
+	--excitement: #f97316;
+}
+
+.dark {
+	--background: #1a1d2e;
+	--card: #252a40;
+	--text-primary: #f1f5f9;
+	--text-muted: #94a3b8;
+	--border: #334155;
+	--brand: #ff5c8d;
+	--accent: #5ec8e8;
+}
+
+@theme inline {
+	--color-background: var(--background);
+	--color-card: var(--card);
+	--color-text-primary: var(--text-primary);
+	--color-text-muted: var(--text-muted);
+	--color-border: var(--border);
+	--color-brand: var(--brand);
+	--color-accent: var(--accent);
+	--color-explore: var(--explore);
+	--color-success: var(--success);
+	--color-warning: var(--warning);
+	--color-danger: var(--danger);
+	--color-excitement: var(--excitement);
+	--font-sans: var(--font-geist-sans);
+	--font-mono: var(--font-geist-mono);
+}
+
+body {
+	background-color: var(--background);
+	color: var(--text-primary);
+	font-family: var(--font-sans), system-ui, sans-serif;
+}
